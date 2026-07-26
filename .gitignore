@@ -1,0 +1,35 @@
+# Sanal ortam
+venv/
+env/
+.venv/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ortam degiskenleri / sirlar
+.env
+.env.*
+!.env.example
+
+# Test ve kapsam ciktilari
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Isletim sistemi
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Veritabani (ileride eklenirse)
+*.db
+*.sqlite
+*.sqlite3
